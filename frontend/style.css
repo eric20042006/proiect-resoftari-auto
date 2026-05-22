@@ -1,0 +1,25 @@
+body {
+  font-family: Arial;
+  margin: 20px;
+}
+
+form {
+  margin-bottom: 20px;
+}
+
+input {
+  margin: 5px;
+  padding: 5px;
+}
+
+button {
+  margin: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+div {
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
